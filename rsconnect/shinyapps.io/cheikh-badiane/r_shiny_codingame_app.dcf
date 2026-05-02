@@ -1,0 +1,10 @@
+name: r_shiny_codingame_app
+title:
+username: cheikh-badiane
+account: cheikh-badiane
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17272434
+bundleId: 11933320
+url: https://cheikh-badiane.shinyapps.io/r_shiny_codingame_app/
+version: 1
